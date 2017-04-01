@@ -1,5 +1,5 @@
 Welcome to the inverted-index wiki!
-## Meek-Inverted-Index Release Notes --------------------------- March 25th, 2017
+## Meek-Inverted-Index Release Notes ------------------ March 25th, 2017
 ### v1.0.0  
 
 ### Definition
