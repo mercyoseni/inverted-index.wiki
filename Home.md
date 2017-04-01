@@ -21,4 +21,4 @@ The purpose of an inverted index is to allow fast full-text searches at a cost o
 
 ### Contact
 - You can contact us by sending a mail to mercy.oseni@andela.com with the subject titled ‘Meek Inverted-index’
-- Enjoy the app on [Meek-inverted-index](meek-inverted-index.herokuapp.com)
+- Enjoy the app on [Meek-inverted-index](https://meek-inverted-index.herokuapp.com)
